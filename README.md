@@ -35,8 +35,8 @@ Map of Italy: `@svg-maps/italy`, CC BY 4.0.
 
 ## Going online
 
-achicorp.com (bought at GoDaddy) already points to Netlify. Netlify builds the
-site from this repository with `netlify.toml` and updates it on every push to
-`main`. `.github/workflows/deploy-godaddy.yml` is a spare way to upload to a
-GoDaddy hosting plan over secure FTP; it only runs when started by hand and
-reads its login from GitHub secrets, never from the code or from chat.
+Hosted on GitHub Pages, like achiscaffolding.com. `.github/workflows/pages.yml`
+builds the site and publishes `dist/`; for now it is started by hand from the
+Actions page. achicorp.com is registered at GoDaddy and its DNS points to
+GitHub: four A rows (185.199.108.153, 185.199.109.153, 185.199.110.153,
+185.199.111.153) and `www` as a CNAME to `ararahxhq-hue.github.io`.
