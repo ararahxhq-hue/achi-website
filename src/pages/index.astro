@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+// Front door: one domain, one folder per country.
+const countries = [
+  { code: 'it', name: 'Italia', note: 'Roma, tutta Italia', href: '/it/' },
+  { code: 'ca', name: 'Canada', note: 'Montréal', href: null },
+  { code: 'fr', name: 'France', note: '', href: null },
+  { code: 'lb', name: 'Lebanon', note: '', href: null },
+];
+---
+<Base lang="en" title="ACHI: scaffolding, interior works, specialised labour" description="ACHI contracting: scaffolding projects, interior works and specialised labour. Choose your country.">
+<main class="door-page">
+  <div class="wrap">
+    <p class="dp-logo">ACHI</p>
+    <h1>Choose your country</h1>
+    <ul class="dp-list">
+      {countries.map((c) => (
+        <li>
+          {c.href
+            ? <a href={c.href}><b>{c.name}</b><span>{c.note}</span></a>
+            : <div><b>{c.name}</b><span>Coming soon</span></div>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</main>
+</Base>
