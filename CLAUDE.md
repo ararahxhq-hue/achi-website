@@ -1,7 +1,7 @@
 # ACHI website rules
 
-The public ACHI website: one domain for every country, one folder per country
-(`/it`, `/ca`, `/fr`, `/lb`). ACHI is a contracting company: scaffolding
+The public ACHI website on **achicorp.com**: one domain for every country, one
+folder per country (`achicorp.com/it`, `/ca`, `/fr`, `/lb`). ACHI is a contracting company: scaffolding
 projects, interior works and specialised labour.
 
 This is not the ARARA app. Jawad does not want the flat "Excel" look of ARARA
@@ -32,7 +32,7 @@ here: the website is modern, attractive and animated.
 - Before showing a change: build, open it at computer (1360px) and phone
   (390px) width, check no sideways scroll, no missing picture, no page error.
 - Pages carry `noindex` until Jawad says the site is live (`live` in
-  `src/layouts/Base.astro`). `SITE_URL` is set once the domain is bought.
+  `src/layouts/Base.astro`). The address is set in `astro.config.mjs`.
 - Push only when Jawad says "push". Never put passwords, tokens or keys in the
   repository or in chat.
 - Write to Jawad in plain language; he does not use Git.

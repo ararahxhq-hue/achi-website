@@ -1,14 +1,14 @@
 # ACHI website
 
 Public website for ACHI: scaffolding, interior works and specialised labour.
-One domain, one folder per country.
+One domain, achicorp.com, with one folder per country.
 
 | Folder | Country | State |
 | --- | --- | --- |
-| `/it/` | Italia | draft |
-| `/ca/` | Canada | not started |
-| `/fr/` | France | not started |
-| `/lb/` | Lebanon | not started |
+| `achicorp.com/it/` | Italia | draft |
+| `achicorp.com/ca/` | Canada | not started |
+| `achicorp.com/fr/` | France | not started |
+| `achicorp.com/lb/` | Lebanon | not started |
 
 Built with Astro as a static site.
 
