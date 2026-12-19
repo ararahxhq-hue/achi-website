@@ -35,7 +35,8 @@ Map of Italy: `@svg-maps/italy`, CC BY 4.0.
 
 ## Going online
 
-The site is hosted on Jawad's GoDaddy hosting. `.github/workflows/deploy-godaddy.yml`
-builds it and uploads `dist/` over secure FTP. It is started by hand from the
-Actions page. The hosting login lives only in the repository's GitHub secrets
-(`FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`), never in the code or in chat.
+achicorp.com (bought at GoDaddy) already points to Netlify. Netlify builds the
+site from this repository with `netlify.toml` and updates it on every push to
+`main`. `.github/workflows/deploy-godaddy.yml` is a spare way to upload to a
+GoDaddy hosting plan over secure FTP; it only runs when started by hand and
+reads its login from GitHub secrets, never from the code or from chat.

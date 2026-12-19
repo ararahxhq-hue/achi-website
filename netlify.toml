@@ -1,0 +1,13 @@
+# Netlify builds the site from this repository and serves the dist/ folder.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Photos, videos, styles and scripts may be kept by browsers for a day.
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
