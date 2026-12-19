@@ -32,3 +32,10 @@ npm run build
 - `brand/` Jawad's original logo files (blue, white, black, emblem), kept untouched
 
 Map of Italy: `@svg-maps/italy`, CC BY 4.0.
+
+## Going online
+
+The site is hosted on Jawad's GoDaddy hosting. `.github/workflows/deploy-godaddy.yml`
+builds it and uploads `dist/` over secure FTP. It is started by hand from the
+Actions page. The hosting login lives only in the repository's GitHub secrets
+(`FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`), never in the code or in chat.
