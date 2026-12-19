@@ -29,5 +29,6 @@ npm run build
 - `public/css/site.css` colours, sizes and all styles
 - `public/js/` the 3D façade tool, the map of Italy, video and photo rows
 - `public/img/` photos, videos and 3D illustrations
+- `brand/` Jawad's original logo files (blue, white, black, emblem), kept untouched
 
 Map of Italy: `@svg-maps/italy`, CC BY 4.0.

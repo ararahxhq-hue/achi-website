@@ -299,3 +299,9 @@ footer b{display:block;font:900 34px var(--display);font-stretch:125%;color:#fff
 .dp-list span{font-size:15px}
 @media (max-width:820px){.dp-list{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.dp-list{grid-template-columns:1fr}}
+
+/* the ACHI wordmark, drawn from Jawad's logo file */
+.logo{display:flex;align-items:center}
+.logo svg{height:26px;width:auto;display:block}
+footer b svg{height:22px;width:auto;display:block}
+.dp-logo svg{height:40px;width:auto;display:block}

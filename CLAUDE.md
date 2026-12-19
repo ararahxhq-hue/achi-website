@@ -15,6 +15,9 @@ here: the website is modern, attractive and animated.
 - Frosted glass panels over photos and on blue areas.
 - Fonts: Archivo (wide, heavy) for titles, Instrument Sans for text.
 - Photos must load complete; client logos move in a strip.
+- The logo on the pages is the ACHI lettering from Jawad's logo file, without
+  "SCAFFOLDING" and without the Lebanese phone number (the site covers all
+  services and countries). The emblem is used only as the browser tab icon.
 - Use the colour and size names in `public/css/site.css` (`--ink`, `--r-lg` …).
 
 ## Content
