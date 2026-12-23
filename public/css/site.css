@@ -53,6 +53,9 @@ header .btn{min-height:42px;padding:0 20px;font-size:15px}
 .menu-btn{display:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--ink-line);background:transparent;color:#fff;font:600 14px var(--body);cursor:pointer}
 .mnav{display:none;padding:6px 0 14px}
 .mnav a{display:flex;align-items:center;min-height:48px;text-decoration:none;font:700 20px var(--display);font-stretch:112%;border-bottom:1px solid var(--ink-line)}
+.mnav a.num{justify-content:space-between;gap:12px}
+.mnav a.num span{font:500 15px var(--body);font-stretch:normal;opacity:.85}
+.mnav a.num b{font-size:17px;white-space:nowrap}
 .mnav .country{margin-top:14px}
 @media (max-width:1180px){nav,.bar>.country,.tel{display:none}.menu-btn{display:block}.mnav.open{display:block}}
 

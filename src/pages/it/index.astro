@@ -8,11 +8,11 @@ import Base from '../../layouts/Base.astro';
     <a class="logo" href="#top" aria-label="ACHI Italia"><svg class="achi" viewBox="0 0 288.31 91.81" role="img" aria-label="ACHI" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M157.212,87.154c-6.406,3.102-14.771,4.651-25.093,4.651c-13.464,0-24.051-3.957-31.764-11.875 c-7.71-7.916-11.567-18.462-11.567-31.642c0-14.036,4.335-25.42,13.005-34.151c8.67-8.73,19.921-13.098,33.752-13.098 c8.57,0,15.791,1.083,21.667,3.244v19.035c-5.876-3.509-12.569-5.264-20.075-5.264c-8.243,0-14.894,2.592-19.952,7.773 s-7.588,12.202-7.588,21.054c0,8.488,2.387,15.25,7.159,20.289c4.776,5.039,11.202,7.559,19.28,7.559 c7.713,0,14.771-1.877,21.177-5.631V87.154z"/> <polygon points="248.466,90.275 228.636,90.275 228.636,54.532 192.28,54.532 192.28,90.275 172.513,90.275 172.513,2.509 192.28,2.509 192.28,37.517 228.636,37.517 228.636,2.509 248.466,2.509 "/> <rect x="268.54" y="2.509" width="19.77" height="87.766"/> <path d="M76.301,47.183h-0.038c-0.577-13.473-4.229-24.971-10.585-33.307C58.854,4.928,49.119,0,38.269,0 C27.412,0,17.731,4.949,11.002,13.927c-6.21,8.295-9.79,19.778-10.356,33.255H0.611L0.09,90.193l15.829,0.194l0.445-36.614h44.182 l0.445,36.614l15.829-0.194L76.301,47.183z M17.531,38.557c2.378-12.204,8.668-22.727,20.738-22.727 c5.969,0,10.952,2.57,14.824,7.646c2.97,3.892,5.092,9.009,6.29,15.081H17.531z"/></svg></a>
     <nav aria-label="Menu"><a href="#servizi">Servizi</a><a href="#misura">Misura</a><a href="#settori">Settori</a><a href="#lavori">I nostri lavori</a><a href="#dove">Dove</a><a href="#chi-siamo">Chi siamo</a><a href="#partner">Lavora con noi</a><a href="#preventivo">Contatti</a></nav>
     <select class="country" aria-label="Paese"><option>Italia</option><option>Libano</option><option>Canada</option></select>
-    <a class="tel" href="tel:+393318007652">+39 331 800 7652</a>
+    <a class="tel" href="https://wa.me/393318007652" aria-label="WhatsApp +39 331 800 7652">+39 331 800 7652</a>
     <button class="menu-btn" id="mbtn" aria-expanded="false" aria-controls="mnav">Menu</button>
     <a class="btn sun" href="#preventivo">Preventivo</a>
   </div>
-  <div class="mnav" id="mnav"><a href="#servizi">Servizi</a><a href="#misura">Misura</a><a href="#settori">Settori</a><a href="#lavori">I nostri lavori</a><a href="#dove">Dove</a><a href="#chi-siamo">Chi siamo</a><a href="#partner">Lavora con noi</a><a href="#preventivo">Contatti</a><a href="tel:+393318007652">+39 331 800 7652</a><select class="country" aria-label="Paese"><option>Italia</option><option>Libano</option><option>Canada</option></select></div>
+  <div class="mnav" id="mnav"><a href="#servizi">Servizi</a><a href="#misura">Misura</a><a href="#settori">Settori</a><a href="#lavori">I nostri lavori</a><a href="#dove">Dove</a><a href="#chi-siamo">Chi siamo</a><a href="#partner">Lavora con noi</a><a href="#preventivo">Contatti</a><a class="num" href="https://wa.me/393318007652"><span>WhatsApp</span><b>+39 331 800 7652</b></a><a class="num" href="tel:+14383563075"><span>Cellulare / WhatsApp</span><b>+1 438 356 3075</b></a><select class="country" aria-label="Paese"><option>Italia</option><option>Libano</option><option>Canada</option></select></div>
 </div></header>
 
 <section class="hero" id="top"><div class="wrap">
@@ -200,10 +200,8 @@ import Base from '../../layouts/Base.astro';
     <h2>Richiedi un preventivo</h2>
     <p class="lead">Risposta entro un giorno lavorativo.</p>
     <div class="reach">
-      <a href="tel:+393318007652"><span>Cellulare Italia</span><b>+39 331 800 7652</b></a>
-      <a href="tel:+14383563075"><span>Cellulare Canada</span><b>+1 438 356 3075</b></a>
-      <div><span>WhatsApp Italia</span><b>+39 331 800 7652</b></div>
-      <div><span>WhatsApp Canada</span><b>+1 438 356 3075</b></div>
+      <a href="https://wa.me/393318007652"><span>WhatsApp</span><b>+39 331 800 7652</b></a>
+      <a href="tel:+14383563075"><span>Cellulare / WhatsApp</span><b>+1 438 356 3075</b></a>
       <a href="mailto:inquiries@achiscaffolding.com"><span>Email</span><b>inquiries@achiscaffolding.com</b></a>
       <div><span>Sede</span><b>Roma, tutta Italia</b></div>
     </div>
@@ -240,7 +238,7 @@ import Base from '../../layouts/Base.astro';
 
 <footer><div class="wrap">
   <div><b><svg class="achi" viewBox="0 0 288.31 91.81" role="img" aria-label="ACHI" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M157.212,87.154c-6.406,3.102-14.771,4.651-25.093,4.651c-13.464,0-24.051-3.957-31.764-11.875 c-7.71-7.916-11.567-18.462-11.567-31.642c0-14.036,4.335-25.42,13.005-34.151c8.67-8.73,19.921-13.098,33.752-13.098 c8.57,0,15.791,1.083,21.667,3.244v19.035c-5.876-3.509-12.569-5.264-20.075-5.264c-8.243,0-14.894,2.592-19.952,7.773 s-7.588,12.202-7.588,21.054c0,8.488,2.387,15.25,7.159,20.289c4.776,5.039,11.202,7.559,19.28,7.559 c7.713,0,14.771-1.877,21.177-5.631V87.154z"/> <polygon points="248.466,90.275 228.636,90.275 228.636,54.532 192.28,54.532 192.28,90.275 172.513,90.275 172.513,2.509 192.28,2.509 192.28,37.517 228.636,37.517 228.636,2.509 248.466,2.509 "/> <rect x="268.54" y="2.509" width="19.77" height="87.766"/> <path d="M76.301,47.183h-0.038c-0.577-13.473-4.229-24.971-10.585-33.307C58.854,4.928,49.119,0,38.269,0 C27.412,0,17.731,4.949,11.002,13.927c-6.21,8.295-9.79,19.778-10.356,33.255H0.611L0.09,90.193l15.829,0.194l0.445-36.614h44.182 l0.445,36.614l15.829-0.194L76.301,47.183z M17.531,38.557c2.378-12.204,8.668-22.727,20.738-22.727 c5.969,0,10.952,2.57,14.824,7.646c2.97,3.892,5.092,9.009,6.29,15.081H17.531z"/></svg></b>ACHI Servizi e Appalti, Via degli Scipioni 132, 00192 Roma, P.IVA 17231971007</div>
-  <div>Italia +39 331 800 7652 · Canada +1 438 356 3075 · inquiries@achiscaffolding.com · © 2026 ACHI</div>
+  <div>WhatsApp +39 331 800 7652 · Cellulare / WhatsApp +1 438 356 3075 · inquiries@achiscaffolding.com · © 2026 ACHI</div>
 </div></footer>
 <script is:inline src="/js/base.js"></script>
 <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
