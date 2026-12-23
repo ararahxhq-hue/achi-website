@@ -39,6 +39,16 @@ import Base from '../../layouts/Base.astro';
         <div class="mrow"><label for="mh">Altezza</label><input id="mh" type="range" min="2" max="40" step="1" value="12"><span class="num"><input id="mhn" type="number" min="2" max="40" value="12" aria-label="Altezza in metri">m</span></div>
       </div>
       <div class="mres"><span>Superficie del ponteggio</span><b id="marea">216 m²</b></div>
+      <div class="opts" role="group" aria-labelledby="optl"><span id="optl">Aggiungi</span>
+        <button class="opt" id="mfan" type="button" aria-pressed="false"><i></i>Mantovana parasassi <em id="mfanl"></em></button>
+        <button class="opt" id="mload" type="button" aria-pressed="false"><i></i>Piano di carico</button>
+        <button class="opt" id="mnet" type="button" aria-pressed="false"><i></i>Reti di protezione <em id="mnetl"></em></button>
+        <button class="opt" id="mhang" type="button" aria-pressed="false"><i></i>Ponteggio sospeso</button>
+        <button class="opt" id="mlife" type="button" aria-pressed="false"><i></i>Linea vita <em id="mlifel"></em></button>
+        <button class="opt" id="mdbl" type="button" aria-pressed="false"><i></i>Ponteggio doppio</button>
+        <button class="opt" id="msign" type="button" aria-pressed="false"><i></i>Segnaletica e protezioni</button>
+        <button class="opt" id="msite" type="button" aria-pressed="false"><i></i>Cantierizzazione</button>
+      </div>
       <div class="mact">
         <button class="btn sun" id="mgo" type="button">Preventivo con queste misure</button>
         <button class="btn line" id="mplay" type="button">Rimonta</button>
