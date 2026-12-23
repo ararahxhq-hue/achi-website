@@ -219,11 +219,49 @@ import Base from '../../layouts/Base.astro';
 </div></section>
 
 <section class="partner" id="partner"><div class="wrap"><div class="box">
-  <div>
+  <div class="pintro">
     <h2>Lavora con noi</h2>
     <p>Subappaltatori, squadre di montaggio, trasportatori e aziende di restauro: registrati come partner e ricevi i cantieri adatti al tuo profilo. Pagamenti entro 30 giorni dalla fattura.</p>
+    <p class="pnext">Dopo la registrazione ti chiediamo i documenti per entrare in cantiere: DURC, visura camerale, patente a crediti e attestati di formazione.</p>
   </div>
-  <a class="btn navy" href="#preventivo">Diventa partner</a>
+  <form class="form" id="pform" novalidate>
+    <div class="fband">Chi sei</div>
+    <div class="row" role="radiogroup" aria-labelledby="ptl"><span class="lab" id="ptl">Ti registri come</span>
+      <div class="seg">
+        <label><input type="radio" name="ptype" value="Azienda" checked><span>Azienda</span></label>
+        <label><input type="radio" name="ptype" value="Lavoratore"><span>Lavoratore</span></label>
+        <label><input type="radio" name="ptype" value="Collaboratore"><span>Collaboratore</span></label>
+      </div>
+    </div>
+    <div class="row" role="group" aria-labelledby="pjl"><span class="lab" id="pjl">Cosa fai</span>
+      <div class="picks"><label><input type="checkbox" name="pjob" value="Ponteggi"><span>Ponteggi</span></label><label><input type="checkbox" name="pjob" value="Cartongesso"><span>Cartongesso</span></label><label><input type="checkbox" name="pjob" value="Controsoffitti"><span>Controsoffitti</span></label><label><input type="checkbox" name="pjob" value="Tinteggiatura"><span>Tinteggiatura</span></label><label><input type="checkbox" name="pjob" value="Restauro"><span>Restauro</span></label><label><input type="checkbox" name="pjob" value="Trasporto"><span>Trasporto</span></label><label><input type="checkbox" name="pjob" value="Sicurezza e PIMUS"><span>Sicurezza e PIMUS</span></label><label><input type="checkbox" name="pjob" value="Altro"><span>Altro</span></label></div>
+    </div>
+    <div class="pair" data-for="Azienda">
+      <div class="row"><label for="pco">Azienda</label><input id="pco" autocomplete="organization"></div>
+      <div class="row"><label for="pvat">P.IVA</label><input id="pvat" inputmode="numeric"></div>
+    </div>
+    <div class="pair">
+      <div class="row" data-for="Azienda"><label for="pteam">Persone in squadra</label><input id="pteam" type="number" min="1" inputmode="numeric"></div>
+      <div class="row" data-for="Lavoratore Collaboratore" hidden><label for="pyears">Anni di esperienza</label><input id="pyears" type="number" min="0" inputmode="numeric"></div>
+      <div class="row"><label for="pzone">Zona di lavoro</label><input id="pzone" placeholder="Roma, Lazio"></div>
+    </div>
+    <div class="row" role="group" aria-labelledby="pdl"><span class="lab" id="pdl">Hai già</span>
+      <div class="picks"><label><input type="checkbox" name="pdoc" value="DURC in regola"><span>DURC in regola</span></label><label><input type="checkbox" name="pdoc" value="Patente a crediti"><span>Patente a crediti</span></label><label><input type="checkbox" name="pdoc" value="Patentino ponteggi (Allegato XXI)"><span>Patentino ponteggi (Allegato XXI)</span></label><label><input type="checkbox" name="pdoc" value="Formazione sicurezza"><span>Formazione sicurezza</span></label></div>
+    </div>
+    <div class="fband">Contatto</div>
+    <div class="pair">
+      <div class="row"><label for="pfirst">Nome</label><input id="pfirst" autocomplete="given-name"></div>
+      <div class="row"><label for="plast">Cognome</label><input id="plast" autocomplete="family-name"></div>
+    </div>
+    <div class="pair">
+      <div class="row"><label for="pmob">Cellulare</label><input id="pmob" type="tel" value="+39 " autocomplete="tel"></div>
+      <div class="row"><label for="pmail">Email</label><input id="pmail" type="email" autocomplete="email"></div>
+    </div>
+    <div class="row"><label for="pabout">Presentazione</label><textarea id="pabout" placeholder="Facoltativo: due righe su di te o sulla tua azienda."></textarea></div>
+    <label class="agree"><input id="pok" type="checkbox"><span>Acconsento a essere contattato da ACHI per proposte di lavoro e di collaborazione.</span></label>
+    <div class="submit"><button class="btn sun" type="submit">Invia la registrazione</button><small>I tuoi dati servono solo a valutare la collaborazione.</small></div>
+    <p class="note" id="pnote" role="status" hidden></p>
+  </form>
 </div></div></section>
 
 <section class="sec" id="preventivo"><div class="wrap quote">
@@ -272,6 +310,7 @@ import Base from '../../layouts/Base.astro';
   <div>WhatsApp&nbsp;+39&nbsp;331&nbsp;800&nbsp;7652 · Cellulare&nbsp;/&nbsp;WhatsApp&nbsp;+1&nbsp;438&nbsp;356&nbsp;3075 · inquiries@achiscaffolding.com · © 2026 ACHI</div>
 </div></footer>
 <script is:inline src="/js/base.js"></script>
+<script is:inline src="/js/partner.js"></script>
 <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script is:inline src="/js/scaffold3d.js"></script>
 <script is:inline src="/js/room3d.js"></script>
