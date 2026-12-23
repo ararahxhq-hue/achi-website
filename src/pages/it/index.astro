@@ -67,6 +67,37 @@ import Base from '../../layouts/Base.astro';
     <figure><div class="pic"><img src="/img/int-soffitto.jpg" alt="Controsoffitto in posa, illustrazione 3D" loading="lazy"><span class="tag">Illustrazione 3D</span></div><figcaption><b>Controsoffitti</b><span>Soffitti ispezionabili, luci, impianti a vista.</span></figcaption></figure>
     <figure><div class="pic"><img src="/img/int-tinta.jpg" alt="Tinteggiatura di una parete, illustrazione 3D" loading="lazy"><span class="tag">Illustrazione 3D</span></div><figcaption><b>Tinteggiatura e finiture</b><span>Uffici, negozi e abitazioni, anche occupati.</span></figcaption></figure>
   </div>
+  <div class="room" id="stanza">
+    <div class="room-l">
+      <h3>Misura la tua stanza</h3>
+      <p class="lead">Muovi le misure e scegli i lavori: i metri quadri si calcolano da soli.</p>
+      <div class="stage" id="stage2">
+        <canvas id="c3r" aria-label="Stanza in 3D: trascina per girarla"></canvas>
+        <img class="fallback" id="fb3r" src="/img/int-tinta.jpg" alt="Tinteggiatura di una parete, illustrazione 3D" hidden>
+        <div class="dim" id="rdW"></div>
+        <div class="dim" id="rdL"></div>
+        <div class="dim" id="rdH"></div>
+        <span class="hint">Trascina per girarla</span>
+      </div>
+    </div>
+    <div class="panel rpanel">
+      <div class="sliders">
+        <div class="mrow"><label for="rw">Larghezza</label><input id="rw" type="range" min="2" max="20" step="0.5" value="5"><span class="num"><input id="rwn" type="number" min="2" max="20" step="0.1" value="5" aria-label="Larghezza in metri">m</span></div>
+        <div class="mrow"><label for="rl">Lunghezza</label><input id="rl" type="range" min="2" max="20" step="0.5" value="4"><span class="num"><input id="rln" type="number" min="2" max="20" step="0.1" value="4" aria-label="Lunghezza in metri">m</span></div>
+        <div class="mrow"><label for="rh">Altezza</label><input id="rh" type="range" min="2.4" max="5" step="0.1" value="2.7"><span class="num"><input id="rhn" type="number" min="2.4" max="5" step="0.1" value="2.7" aria-label="Altezza in metri">m</span></div>
+      </div>
+      <div class="mres"><span>Superficie della stanza</span><b id="rarea">20 m²</b></div>
+      <div class="jobs" role="group" aria-label="Lavori da fare">
+        <button class="job" id="rj-paint" type="button" aria-pressed="true"><i></i><span><b>Tinteggiatura</b><small>Pareti e soffitto</small></span><em id="rm-paint">68,6 m²</em></button>
+        <button class="job" id="rj-board" type="button" aria-pressed="false"><i></i><span><b>Cartongesso</b><small>Sulle quattro pareti</small></span><em id="rm-board">48,6 m²</em></button>
+        <button class="job" id="rj-ceil" type="button" aria-pressed="false"><i></i><span><b>Controsoffitto</b><small>Su tutta la stanza</small></span><em id="rm-ceil">20 m²</em></button>
+      </div>
+      <div class="mact">
+        <button class="btn sun" id="rgo" type="button">Preventivo con queste misure</button>
+        <p class="mnote">Superfici lorde per il preventivo: porte e finestre non sono detratte. Disegno illustrativo, non è un progetto.</p>
+      </div>
+    </div>
+  </div>
   <h3 class="sub">Ponteggi: tutti i servizi</h3>
   <div class="chips"><a href="#preventivo" data-area="Ponteggi per facciate">Ponteggi per facciate</a><a href="#preventivo" data-area="Ponteggi sospesi">Ponteggi sospesi</a><a href="#preventivo" data-area="Noleggio a caldo">Noleggio a caldo</a><a href="#preventivo" data-area="Noleggio a freddo">Noleggio a freddo</a><a href="#preventivo" data-area="Ponteggi per ponti e viadotti">Ponteggi per ponti e viadotti</a><a href="#preventivo" data-area="Impalcature per eventi">Impalcature per eventi</a><a href="#preventivo" data-area="Copertura provvisoria sottotetto">Copertura provvisoria sottotetto</a><a href="#preventivo" data-area="Ponteggi per costruzioni speciali">Ponteggi per costruzioni speciali</a><a href="#preventivo" data-area="Sicurezza sul lavoro">Sicurezza sul lavoro</a><a href="#preventivo" data-area="Ponteggi multidirezionali">Ponteggi multidirezionali</a><a href="#preventivo" data-area="Ponteggi tradizionali (telai)">Ponteggi tradizionali (telai)</a><a href="#preventivo" data-area="Ponteggi tubi e giunti">Ponteggi tubi e giunti</a></div>
 </div></section>
@@ -243,6 +274,7 @@ import Base from '../../layouts/Base.astro';
 <script is:inline src="/js/base.js"></script>
 <script is:inline src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script is:inline src="/js/scaffold3d.js"></script>
+<script is:inline src="/js/room3d.js"></script>
 <script is:inline src="/js/map.js"></script>
 <script is:inline src="/js/reel.js"></script>
 <script is:inline src="/js/strips.js"></script>
