@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 ---
-<Base lang="it" title="ACHI Italia: ponteggi, lavori interni e manodopera specializzata" description="ACHI a Roma e in tutta Italia: ponteggi e opere provvisionali, lavori interni e finiture, manodopera specializzata. Richiedi un preventivo.">
+<Base lang="it" title="ACHI Italia: ponteggi, lavori interni e manodopera specializzata" description="ACHI a Roma e in tutta Italia: ponteggi, lavori interni, ristrutturazione e arredamento di appartamenti, manodopera specializzata. Richiedi un preventivo.">
 
 <header><div class="wrap">
   <div class="bar">
@@ -67,7 +67,7 @@ import Base from '../../layouts/Base.astro';
   <div class="shead"><h2>Cosa facciamo</h2><p class="lead">Tre aree di lavoro, un solo referente. Non trovi la tua? Scegli «Altro progetto»: leggiamo ogni richiesta.</p></div>
   <div class="doors">
     <a class="door" href="#preventivo" data-area="Ponteggi e opere provvisionali"><img src="/img/s04.jpg" alt="Ponteggio su una torre in mattoni" loading="lazy" style="object-position:50% 35%"><div><b>Ponteggi e opere provvisionali</b><span>Noleggio a caldo e a freddo, montaggio, puntellature, coperture provvisorie.</span><i>Chiedi un preventivo</i></div></a>
-    <a class="door" href="#preventivo" data-area="Lavori interni e finiture"><img src="/img/int-soffitto.jpg" alt="Controsoffitto in posa, illustrazione 3D" loading="lazy"><div><b>Lavori interni e finiture</b><span>Cartongesso, controsoffitti, tinteggiatura, ristrutturazione di uffici, negozi e abitazioni.</span><i>Chiedi un preventivo</i></div></a>
+    <a class="door" href="#preventivo" data-area="Lavori interni e finiture"><img src="/img/int-soffitto.jpg" alt="Controsoffitto in posa, illustrazione 3D" loading="lazy"><div><b>Lavori interni e finiture</b><span>Cartongesso, controsoffitti, tinteggiatura, ristrutturazione, arredamento e decorazione di uffici, negozi e abitazioni.</span><i>Chiedi un preventivo</i></div></a>
     <a class="door" href="#preventivo" data-area="Manodopera specializzata"><img src="/img/s01.jpg" alt="Montatore ACHI con imbracatura stringe un giunto" loading="lazy" style="object-position:50% 45%"><div><b>Manodopera specializzata</b><span>Montatori patentinati, preposti, tecnici PIMUS e squadre per il tuo cantiere.</span><i>Chiedi un preventivo</i></div></a>
     <a class="door" href="#preventivo" data-area="Altro progetto"><img src="/img/events.jpg" alt="Allestimento per evento" loading="lazy"><div><b>Altro progetto</b><span>Restauro, eventi, lavori particolari: se è edilizia, raccontacelo.</span><i>Raccontaci il progetto</i></div></a>
   </div>
@@ -77,10 +77,13 @@ import Base from '../../layouts/Base.astro';
     <figure><div class="pic"><img src="/img/int-soffitto.jpg" alt="Controsoffitto in posa, illustrazione 3D" loading="lazy"><span class="tag">Illustrazione 3D</span></div><figcaption><b>Controsoffitti</b><span>Soffitti ispezionabili, luci, impianti a vista.</span></figcaption></figure>
     <figure><div class="pic"><img src="/img/int-tinta.jpg" alt="Tinteggiatura di una parete, illustrazione 3D" loading="lazy"><span class="tag">Illustrazione 3D</span></div><figcaption><b>Tinteggiatura e finiture</b><span>Uffici, negozi e abitazioni, anche occupati.</span></figcaption></figure>
   </div>
+  <h3 class="sub">Casa pronta, chiavi in mano</h3>
+  <p class="lead">Hai preso un appartamento in affitto o l'hai appena comprato? Lo ristrutturiamo, lo arrediamo e lo decoriamo: entri in una casa finita.</p>
+  <div class="chips under"><a href="#preventivo" data-area="Ristrutturazione di appartamenti">Ristrutturazione di appartamenti</a><a href="#preventivo" data-area="Arredamento">Arredamento</a><a href="#preventivo" data-area="Decorazione d'interni">Decorazione d'interni</a><a href="#preventivo" data-area="Casa pronta, chiavi in mano">Casa pronta, chiavi in mano</a></div>
   <div class="room" id="stanza">
     <div class="room-l">
       <h3>Misura la tua stanza</h3>
-      <p class="lead">Muovi le misure e scegli i lavori: i metri quadri si calcolano da soli.</p>
+      <p class="lead">Muovi le misure, scegli i lavori e arreda la stanza: i metri quadri si calcolano da soli.</p>
       <div class="stage" id="stage2">
         <canvas id="c3r" aria-label="Stanza in 3D: trascina per girarla"></canvas>
         <img class="fallback" id="fb3r" src="/img/int-tinta.jpg" alt="Tinteggiatura di una parete, illustrazione 3D" hidden>
@@ -101,6 +104,8 @@ import Base from '../../layouts/Base.astro';
         <button class="job" id="rj-paint" type="button" aria-pressed="true"><i></i><span><b>Tinteggiatura</b><small>Pareti e soffitto</small></span><em id="rm-paint">68,6 m²</em></button>
         <button class="job" id="rj-board" type="button" aria-pressed="false"><i></i><span><b>Cartongesso</b><small>Sulle quattro pareti</small></span><em id="rm-board">48,6 m²</em></button>
         <button class="job" id="rj-ceil" type="button" aria-pressed="false"><i></i><span><b>Controsoffitto</b><small>Su tutta la stanza</small></span><em id="rm-ceil">20 m²</em></button>
+        <button class="job" id="rj-furn" type="button" aria-pressed="false"><i></i><span><b>Arredamento</b><small>Mobili per la stanza</small></span></button>
+        <button class="job" id="rj-decor" type="button" aria-pressed="false"><i></i><span><b>Decorazione d'interni</b><small>Tende, quadri, luci e tappeti</small></span></button>
       </div>
       <div class="mact">
         <button class="btn sun" id="rgo" type="button">Preventivo con queste misure</button>
@@ -289,7 +294,7 @@ import Base from '../../layouts/Base.astro';
     <div class="fband">Lavoro</div>
     <div class="pair">
       <div class="row"><label for="svc">Servizio</label>
-        <select id="svc"><option>Ponteggi e opere provvisionali</option><option>Lavori interni e finiture</option><option>Manodopera specializzata</option><option>Altro progetto</option><option>Ponteggi per facciate</option><option>Ponteggi sospesi</option><option>Noleggio a caldo</option><option>Noleggio a freddo</option><option>Ponteggi per ponti e viadotti</option><option>Impalcature per eventi</option><option>Copertura provvisoria sottotetto</option><option>Ponteggi per costruzioni speciali</option><option>Sicurezza sul lavoro</option><option>Ponteggi multidirezionali</option><option>Ponteggi tradizionali (telai)</option><option>Ponteggi tubi e giunti</option></select></div>
+        <select id="svc"><option>Ponteggi e opere provvisionali</option><option>Lavori interni e finiture</option><option>Manodopera specializzata</option><option>Altro progetto</option><option>Ristrutturazione di appartamenti</option><option>Arredamento</option><option>Decorazione d'interni</option><option>Casa pronta, chiavi in mano</option><option>Ponteggi per facciate</option><option>Ponteggi sospesi</option><option>Noleggio a caldo</option><option>Noleggio a freddo</option><option>Ponteggi per ponti e viadotti</option><option>Impalcature per eventi</option><option>Copertura provvisoria sottotetto</option><option>Ponteggi per costruzioni speciali</option><option>Sicurezza sul lavoro</option><option>Ponteggi multidirezionali</option><option>Ponteggi tradizionali (telai)</option><option>Ponteggi tubi e giunti</option></select></div>
       <div class="row"><label for="when">Inizio lavori</label><input id="when" type="month"></div>
     </div>
     <div class="pair">
